@@ -2,6 +2,8 @@
 
 Bug reports, reproducible CLO import examples, performance improvements and documentation fixes are welcome.
 
+If you use an AI coding agent, start with [the setup and contribution guide](docs/AI_AGENTS.md) and ask it to read [AGENTS.md](AGENTS.md). Review its changes and verification results before opening a pull request.
+
 Use Node.js 24 and run the following from the repository root.
 
 ```sh
