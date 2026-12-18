@@ -2,7 +2,7 @@
 
 **A free, open-source virtual fitting room and garment simulation editor that runs in your browser.**
 
-[Launch the free editor](https://jackharper123.github.io/cloth-fiton-online/) · [CLO 3D import guide](docs/CLO_IMPORT.md) · [Report a bug](https://github.com/jackharper123/cloth-fiton-online/issues/new/choose) · [Contribute](CONTRIBUTING.md)
+[Launch the free editor](https://jackharper123.github.io/cloth-fiton-online/) · [Set up with an AI agent](docs/AI_AGENTS.md) · [CLO 3D import guide](docs/CLO_IMPORT.md) · [Report a bug](https://github.com/jackharper123/cloth-fiton-online/issues/new/choose) · [Contribute](CONTRIBUTING.md)
 
 [![Build and tests](https://github.com/jackharper123/cloth-fiton-online/actions/workflows/ci.yml/badge.svg)](https://github.com/jackharper123/cloth-fiton-online/actions/workflows/ci.yml)
 [![Code license MIT](https://img.shields.io/badge/code_license-MIT-red.svg)](LICENSE)
@@ -11,15 +11,15 @@ Import compatible **CLO 3D ZPRJ/ZPAC projects**, OBJ, GLB, glTF or ZIP garment e
 
 The editor combines React, TypeScript, Three.js, an XPBD cloth solver and optional WebGPU acceleration. It opens directly into the workspace and requires no account. Imported garments stay in browser memory. Measurements are saved locally only when you choose **Save model**.
 
-| Capability | Included |
-| --- | --- |
-| Garment import | Compatible saved CLO 3D panels, garment-only projects, OBJ, GLB, glTF and ZIP exports |
-| Virtual fitting | Eight body measurements, two body forms and complete top/bottom or one-piece outfits |
-| Cloth simulation | Gravity, stretch, bending, wind, pins and body contact, with GPU support and CPU fallback |
-| Fit inspection | Body clearance, tension and stretch views, plus a fit report |
-| Animation | Original idle, walk and run cycles, plus standing and sleeve inspection |
-| Augmented reality | Life-size floor placement in compatible Android WebXR browsers |
-| Local export | Saved model JSON and simulated garment OBJ |
+| Capability        | Included                                                                                  |
+| ----------------- | ----------------------------------------------------------------------------------------- |
+| Garment import    | Compatible saved CLO 3D panels, garment-only projects, OBJ, GLB, glTF and ZIP exports     |
+| Virtual fitting   | Eight body measurements, two body forms and complete top/bottom or one-piece outfits      |
+| Cloth simulation  | Gravity, stretch, bending, wind, pins and body contact, with GPU support and CPU fallback |
+| Fit inspection    | Body clearance, tension and stretch views, plus a fit report                              |
+| Animation         | Original idle, walk and run cycles, plus standing and sleeve inspection                   |
+| Augmented reality | Life-size floor placement in compatible Android WebXR browsers                            |
+| Local export      | Saved model JSON and simulated garment OBJ                                                |
 
 **Compatibility has limits.** This is a browser fitting preview with approximate body shapes, materials and collisions. Arbitrary CLO projects and flat-pattern reconstruction are not universally supported. It has no demonstrated parity with CLO's simulation engine or physical fit validation. See [supported inputs and limits](docs/CLO_IMPORT.md).
 
@@ -40,6 +40,23 @@ npm run check
 npm test
 npm run preview
 ```
+
+## Use your AI coding agent
+
+Open your coding agent in the directory where you want the project. It needs access to your terminal and project files. Give it this prompt.
+
+```text
+Get Cloth Fiton Online running locally for me.
+The source is https://github.com/jackharper123/cloth-fiton-online.
+Clone the repository, or reuse my existing checkout without overwriting my work.
+Read README.md and AGENTS.md. Check that Git, Node.js 24 and npm are available.
+Run npm ci, then npm run dev. Verify that the garment editor loads,
+and show me the actual local URL. Keep my garments and measurements local.
+Local setup does not require a GitHub login, CLO installation or API key.
+Do not publish files or create cloud resources as part of local setup.
+```
+
+The [AI agent guide](docs/AI_AGENTS.md) includes prompts for making changes and diagnosing garment imports, a map of the code, verification commands and the fork/pull-request workflow. The root [AGENTS.md](AGENTS.md) gives coding agents project-specific instructions. Ask your agent to read it explicitly if your tool does not load it automatically.
 
 ## Project layout
 
