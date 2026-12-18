@@ -1,0 +1,53 @@
+{
+  "name": "cloth-fiton-online",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Free browser-based 3D cloth simulation and virtual fitting editor with compatible CLO 3D imports, WebGPU and WebXR AR.",
+  "license": "MIT",
+  "homepage": "https://jackharper123.github.io/cloth-fiton-online/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jackharper123/cloth-fiton-online.git"
+  },
+  "bugs": "https://github.com/jackharper123/cloth-fiton-online/issues",
+  "keywords": [
+    "cloth-simulation",
+    "clo3d",
+    "virtual-fitting-room",
+    "webgpu",
+    "webxr",
+    "threejs",
+    "garment-simulation"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/prepare-notices.mjs && tsc -b && vite build",
+    "build:pages": "node scripts/prepare-notices.mjs && tsc -b && vite build --mode pages",
+    "check": "node scripts/check-repository.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "format": "prettier --write src tests index.html vite.config.ts",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "fflate": "^0.8.3",
+    "lucide-react": "^0.468.0",
+    "meshoptimizer": "^0.18.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.171.0",
+    "three-mesh-bvh": "^0.8.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@webgpu/types": "0.1.74",
+    "prettier": "^3.6.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  }
+}

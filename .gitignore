@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+.codex-attachments/
+.private-assets/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tsbuildinfo
+*.log

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jackharper123.github.io/cloth-fiton-online/sitemap.xml

@@ -1,0 +1,257 @@
+.viewer-panel {
+  container-type: inline-size;
+}
+.fit-modes,
+.no-fit {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  background: #2b0b0ded;
+  border: 1px solid #6a3034;
+  border-radius: 10px;
+  padding: 4px;
+  font: 11px Manrope;
+  color: #c3bfc0;
+}
+.no-fit {
+  padding: 10px 14px;
+}
+.fit-modes button {
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.fit-modes button:hover {
+  color: white;
+}
+.fit-modes button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1px #bf4c53;
+  background: #6f1d22;
+  color: #efeced;
+}
+.fit-legend {
+  position: absolute;
+  bottom: 128px;
+  left: 18px;
+  width: 184px;
+  padding: 12px;
+  border: 1px solid #702d31;
+  background: #2d0c0ed9;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  font: 11px Manrope;
+  color: #e4e0e1;
+  pointer-events: none;
+}
+.fit-gradient {
+  height: 6px;
+  border-radius: 5px;
+  margin: 10px 0 5px;
+}
+.fit-ticks,
+.fit-totals,
+.fit-report h3,
+.chart-advice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fit-ticks,
+.fit-legend p {
+  font: 9px/1.5 Manrope;
+  color: #b6b1b3;
+}
+.fit-legend p {
+  margin: 9px 0 0;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.fit-legend p b {
+  color: #f0edee;
+}
+.fit-legend button,
+.inspect-link,
+.chart-advice button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  color: #c9c0c3;
+}
+.fit-legend button {
+  margin-top: 8px;
+  pointer-events: auto;
+  font-size: 11px;
+}
+.fit-report {
+  font: 11px Manrope;
+  color: #cdc9ca;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #562427;
+}
+.fit-report h3 {
+  font-size: 14px;
+  font-weight: 550;
+  margin-bottom: 14px;
+  color: #eeeced;
+}
+.fit-report h3 small {
+  color: #cec5c8;
+  font: 10px Manrope;
+}
+.fit-totals {
+  background: #3a1315;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 9px;
+  color: #c0bcbd;
+}
+.fit-totals b {
+  color: #f7f6f6;
+  font: 500 12px Manrope;
+  display: block;
+  margin-bottom: 3px;
+}
+.fit-report table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  margin: 10px 0;
+  font-size: 10px;
+}
+.fit-report th,
+.fit-report td {
+  padding: 6px 1px;
+  border-bottom: 1px solid #4f2124;
+  font-weight: 400;
+}
+.fit-report tr th:first-child {
+  text-align: left;
+}
+.fit-report thead {
+  color: #979193;
+}
+.fit-report tr small {
+  display: block;
+  font: 9px Manrope;
+  color: #a6a0a2;
+}
+.fit-report [data-mode='fit'] tr > :nth-child(2),
+.fit-report [data-mode='tension'] tr > :nth-child(3),
+.fit-report [data-mode='stretch'] tr > :nth-child(4) {
+  color: #e0dbdc;
+  font-weight: 650;
+}
+.fit-report .picked {
+  background: #58191d;
+}
+.fit-report p,
+.fit-report details {
+  font: 10px/1.55 Manrope;
+  margin: 8px 0 0;
+  color: #b3afb0;
+}
+.fit-report p.fit-alert {
+  color: #ffb493;
+}
+.fit-report summary {
+  color: #c8bec1;
+  cursor: pointer;
+}
+.chart-advice {
+  margin-top: 13px;
+  flex-wrap: wrap;
+  font: 10px Manrope;
+}
+.chart-advice p {
+  width: 100%;
+  margin-top: 4px;
+  font-size: 9px;
+}
+.chart-advice b {
+  color: #c9c3c5;
+  font-weight: 500;
+}
+.inspect-link {
+  font: 11px Manrope;
+  margin: 14px 0;
+}
+@container (max-width:570px) {
+  .viewer-heading > div {
+    display: none;
+  }
+  .viewer-heading {
+    justify-content: flex-end;
+    right: 10px;
+    top: 18px;
+  }
+  .fit-modes {
+    left: calc(50% - 14px);
+    top: 15px;
+  }
+  .fit-modes button {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+  .fit-legend {
+    left: 10px;
+    bottom: 118px;
+    padding: 9px;
+    width: 143px;
+  }
+  .fit-legend p {
+    font-size: 9px;
+  }
+  .fit-legend button {
+    font-size: 10px;
+  }
+}
+@container (max-width:345px) {
+  .fit-modes button {
+    padding: 8px 6px;
+    font-size: 9px;
+  }
+  .fit-legend {
+    width: 132px;
+    font-size: 10px;
+  }
+}
+@media (max-height: 640px) and (min-width: 801px) {
+  .fit-modes {
+    top: 8px;
+  }
+  .viewer-heading {
+    top: 10px;
+  }
+  .fit-legend {
+    bottom: 93px;
+    padding: 8px;
+  }
+  .viewer-footer {
+    gap: 8px;
+    bottom: 10px;
+  }
+}
+
+.fit-inspector-actions {
+  display: flex;
+  justify-content: space-between;
+}
+.fit-inspector-actions button:hover {
+  color: white;
+}
+@container (max-width:570px) {
+  .fit-inspector-actions button {
+    font-size: 10px;
+    gap: 2px;
+  }
+  .fit-legend {
+    bottom: 136px;
+  }
+}

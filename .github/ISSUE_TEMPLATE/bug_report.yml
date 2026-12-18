@@ -1,0 +1,29 @@
+name: Bug report
+description: Report an editor, cloth simulation or garment import problem.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: Describe what you expected and what the editor did.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the garment format, measurements and motion. Share a file only if you may publish it.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Android, Brave on Windows, GPU if known
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Screenshots or other details
+      description: Remove personal information and secrets.
